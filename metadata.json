@@ -1,0 +1,5 @@
+{
+  "name": "KubeOptimus AI",
+  "description": "Expert Kubernetes resource optimization AI for analyzing workload metrics and suggesting optimal configurations.",
+  "requestFramePermissions": []
+}
